@@ -160,4 +160,10 @@ async function startServer() {
   startListening(basePort);
 }
 
-startServer();
+// For Vercel serverless functions
+export default app;
+
+// For local development
+if (import.meta.url === `file://${process.argv[1]}`) {
+  startServer();
+}
