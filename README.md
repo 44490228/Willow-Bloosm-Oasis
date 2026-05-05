@@ -16,7 +16,7 @@ View your app in AI Studio: https://ai.studio/apps/c26a6baf-a899-4450-bee8-616e4
 1. Install dependencies:
    `npm install`
 2. Copy `.env.example` to `.env` and set your Stripe keys:
-   `STRIPE_SECRET_KEY=sk_test_51TTm3EHLNA4VkOjwKq8fabF7LHitj9IHHkEr7aLjjcFZoD0iaRJodKttOWQYPMWKpzxCqMIe5VmxMkagXh1CXnb400AU4BMqh6`
-   `VITE_STRIPE_PUBLISHABLE_KEY=pk_test_51TTm3EHLNA4VkOjwUNcFMFf6vLW0l3BlLXKO8APRmyPdf9mSdQXjKMpfqS9TLCpwe8vMqwoxBWFIqRS47s2rdTKD00uaeRVVtf`
+   `STRIPE_SECRET_KEY=your_stripe_secret_key_here`
+   `VITE_STRIPE_PUBLISHABLE_KEY=your_stripe_publishable_key_here`
 3. Run the app:
    `npm run dev`
